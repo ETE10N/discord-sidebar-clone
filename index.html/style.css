@@ -1,0 +1,128 @@
+:root{
+  --bg: #0f1720;
+  --muted: #97a0b3;
+  --item-bg: rgba(255,255,255,0.03);
+  --glass: rgba(255,255,255,0.04);
+  --white: #e6eef6;
+  --radius: 14px;
+  --sidebar-w: 72px;
+}
+
+/* resets */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#3f495e 0%, #3f495e 100%);
+  display:flex;
+  align-items:flex-start;
+}
+
+/* sidebar */
+.sidebar{
+  width:var(--sidebar-w);
+  height:100vh;
+  padding:12px 8px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  background:var(--bg);
+  border-right:1px solid rgba(187, 174, 174, 0.03);
+  position:fixed;
+  left:0;
+  top:0;
+}
+
+/* server btns */
+.server-btn{
+  width:56px;
+  height:56px;
+  border-radius:var(--radius);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--item-bg);
+  cursor:pointer;
+  transition:transform .16s ease, box-shadow .16s ease, background .16s;
+  color:var(--white);
+  border: none;
+  outline: none;
+  padding:0;
+  font-weight:600;
+  font-size:18px;
+  user-select:none;
+}
+
+
+
+/* hover efect loading */
+.server-btn:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* active mode */
+.server-btn.active{
+  border-radius:12px;
+  box-shadow: 0 0 0 3px rgba(88,101,242,0.12);
+  background: linear-gradient(180deg, rgba(88,101,242,0.12), rgba(88,101,242,0.06));
+}
+
+/* servers */
+.servers{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  margin-top:4px;
+}
+
+/* thin line */
+.sep{
+  height:1px;
+  width:100%;
+  background:rgba(255,255,255,0.02);
+  margin:6px 0;
+  border-radius:4px;
+}
+
+/* add btn */
+.server-btn.add{
+  width:56px;
+  height:56px;
+  border-radius:12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.02));
+  color:var(--muted);
+  font-size:26px;
+}
+
+.server-btn.add .plus{line-height:0;}
+
+/* spacebar for push item down */
+.spacer{flex:1}
+
+/* profile */
+.server-btn.profile{
+  width:56px;
+  height:56px;
+  border-radius:12px;
+  padding:4px;
+  overflow:hidden;
+}
+.server-btn.profile img{
+  width:120%;
+  height:120%;
+  object-fit:cover;
+  border-radius:10px;
+  display:block;
+  border:2px solid rgba(255,255,255,0.03);
+}
+
+.logo-img{
+  width: 55px;
+  height: 55px;
+  object-fit:cover;
+  border-radius:6px; 
+  display:block;
+}
+

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="eng">
+<head>
+  <meta charset="utf-8" />
+  <title>Discord-like Sidebar (Clone)</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="servers">
+   
+    <button class="server-btn logo" aria-label="logo">
+      <img src="img/images.discord.png" alt="logo" class="logo-img">
+    </button>
+
+    <!-- btns group -->
+    <div class="servers">
+      <button class="server-btn active" aria-label="server 1">A</button>
+      <button class="server-btn" aria-label="server 2">B</button>
+      <button class="server-btn" aria-label="server 3">C</button>
+      <button class="server-btn" aria-label="server 4">D</button>
+    </div>
+
+    <!-- separator -->
+    <div class="sep" role="separator" aria-hidden></div>
+
+    <!-- adding -->
+    <button class="server-btn add" aria-label="add">
+      <span class="plus">+</span>
+    </button>
+
+    <!--space between-->
+    <div class="spacer"></div>
+
+    <!-- profile -->
+    <button class="server-btn profile" aria-label="profile">
+      <img src="img/images2.png">
+    </button>
+  </aside>
+
+</body>
+</html>
